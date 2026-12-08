@@ -1,0 +1,17 @@
+# Entorno virtual de Python
+.venv/
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+# Credenciales y variables de entorno
+.env
+.env.*
+.aws/
+credentials
+*.pem
+*.key
+# Configuración local del editor
+.vscode/
+# Archivos temporales
+*.tmp
+*.log
