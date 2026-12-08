@@ -1,0 +1,19 @@
+{
+    "Label": "DeliveryToS3.DataFreshness",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-12-08T19:02:00+01:00",
+            "Average": 60.0,
+            "Sum": 120.0,
+            "Maximum": 60.0,
+            "Unit": "Seconds"
+        },
+        {
+            "Timestamp": "2026-12-08T19:03:00+01:00",
+            "Average": 60.0,
+            "Sum": 60.0,
+            "Maximum": 60.0,
+            "Unit": "Seconds"
+        }
+    ]
+}

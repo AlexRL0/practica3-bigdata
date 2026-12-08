@@ -1,0 +1,19 @@
+{
+  "DeliveryStreamName": "firehose-clickstream-demo",
+  "DeliveryStreamType": "KinesisStreamAsSource",
+  "KinesisStreamSourceConfiguration": {
+    "KinesisStreamARN": "KINESIS_ARN_PLACEHOLDER",
+    "RoleARN": "LAB_ROLE_ARN_PLACEHOLDER"
+  },
+  "ExtendedS3DestinationConfiguration": {
+    "BucketARN": "BUCKET_ARN_PLACEHOLDER",
+    "RoleARN": "LAB_ROLE_ARN_PLACEHOLDER",
+    "Prefix": "json/!{timestamp:yyyy/MM/dd/HH}/",
+    "ErrorOutputPrefix": "errores/json/!{firehose:error-output-type}/!{timestamp:yyyy/MM/dd/HH}/",
+    "BufferingHints": {
+      "SizeInMBs": 5,
+      "IntervalInSeconds": 60
+    },
+    "CompressionFormat": "GZIP"
+  }
+}

@@ -1,0 +1,24 @@
+{
+    "WorkGroup": {
+        "Name": "primary",
+        "State": "ENABLED",
+        "Configuration": {
+            "ResultConfiguration": {},
+            "EnforceWorkGroupConfiguration": false,
+            "PublishCloudWatchMetricsEnabled": true,
+            "RequesterPaysEnabled": false,
+            "EngineVersion": {
+                "SelectedEngineVersion": "AUTO",
+                "EffectiveEngineVersion": "Athena engine version 3"
+            },
+            "EnableMinimumEncryptionConfiguration": false,
+            "SystemTableStatuses": [
+                {
+                    "TableName": "QUERY_EXECUTIONS",
+                    "Enabled": false
+                }
+            ]
+        },
+        "CreationTime": "2026-03-26T02:33:49.199000+01:00"
+    }
+}

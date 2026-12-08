@@ -1,0 +1,118 @@
+{
+    "TableList": [
+        {
+            "Name": "clickstream_events",
+            "DatabaseName": "clickstream_db",
+            "Owner": "hadoop",
+            "CreateTime": "2026-12-08T19:18:20+01:00",
+            "UpdateTime": "2026-12-08T19:18:20+01:00",
+            "LastAccessTime": "1970-01-01T01:00:00+01:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "usuario",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "pagina",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "timestamp",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://practica3-datos-5c121aff/json",
+                "InputFormat": "org.apache.hadoop.mapred.TextInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.IgnoreKeyTextOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.openx.data.jsonserde.JsonSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {},
+                "SkewedInfo": {
+                    "SkewedColumnNames": [],
+                    "SkewedColumnValues": [],
+                    "SkewedColumnValueLocationMaps": {}
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "EXTERNAL": "TRUE",
+                "transient_lastDdlTime": "1796753900"
+            },
+            "CreatedBy": "arn:aws:sts::891377359283:assumed-role/voclabs/user3710985=alejandrorl630@gmail.com",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "891377359283",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        },
+        {
+            "Name": "clickstream_events_parquet",
+            "DatabaseName": "clickstream_db",
+            "Owner": "hadoop",
+            "CreateTime": "2026-12-08T20:22:47+01:00",
+            "UpdateTime": "2026-12-08T20:22:47+01:00",
+            "LastAccessTime": "1970-01-01T01:00:00+01:00",
+            "Retention": 0,
+            "StorageDescriptor": {
+                "Columns": [
+                    {
+                        "Name": "usuario",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "pagina",
+                        "Type": "string"
+                    },
+                    {
+                        "Name": "timestamp",
+                        "Type": "string"
+                    }
+                ],
+                "Location": "s3://practica3-datos-5c121aff/parquet",
+                "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+                "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+                "Compressed": false,
+                "NumberOfBuckets": -1,
+                "SerdeInfo": {
+                    "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+                    "Parameters": {
+                        "serialization.format": "1"
+                    }
+                },
+                "BucketColumns": [],
+                "SortColumns": [],
+                "Parameters": {},
+                "SkewedInfo": {
+                    "SkewedColumnNames": [],
+                    "SkewedColumnValues": [],
+                    "SkewedColumnValueLocationMaps": {}
+                },
+                "StoredAsSubDirectories": false
+            },
+            "PartitionKeys": [],
+            "TableType": "EXTERNAL_TABLE",
+            "Parameters": {
+                "EXTERNAL": "TRUE",
+                "transient_lastDdlTime": "1796757767"
+            },
+            "CreatedBy": "arn:aws:sts::891377359283:assumed-role/voclabs/user3710985=alejandrorl630@gmail.com",
+            "IsRegisteredWithLakeFormation": false,
+            "CatalogId": "891377359283",
+            "VersionId": "0",
+            "IsMultiDialectView": false,
+            "IsMaterializedView": false
+        }
+    ]
+}

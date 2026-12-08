@@ -1,0 +1,32 @@
+Reenviando eventos originales para conversion a Parquet...
+Evento 1 enviado: {'usuario': 'user1', 'pagina': '/checkout', 'timestamp': '2026-12-08T18:01:41.186783+00:00'}
+Evento 2 enviado: {'usuario': 'user1', 'pagina': '/productos', 'timestamp': '2026-12-08T18:01:42.316395+00:00'}
+Evento 3 enviado: {'usuario': 'user1', 'pagina': '/contacto', 'timestamp': '2026-12-08T18:01:46.824517+00:00'}
+Evento 4 enviado: {'usuario': 'user1', 'pagina': '/inicio', 'timestamp': '2026-12-08T18:01:47.950759+00:00'}
+Evento 5 enviado: {'usuario': 'user1', 'pagina': '/productos', 'timestamp': '2026-12-08T18:01:49.078738+00:00'}
+Evento 6 enviado: {'usuario': 'user1', 'pagina': '/checkout', 'timestamp': '2026-12-08T18:01:54.710977+00:00'}
+Evento 7 enviado: {'usuario': 'user1', 'pagina': '/checkout', 'timestamp': '2026-12-08T18:01:56.965575+00:00'}
+Evento 8 enviado: {'usuario': 'user1', 'pagina': '/productos', 'timestamp': '2026-12-08T18:02:03.727997+00:00'}
+Evento 9 enviado: {'usuario': 'user1', 'pagina': '/inicio', 'timestamp': '2026-12-08T18:02:07.107663+00:00'}
+Evento 10 enviado: {'usuario': 'user1', 'pagina': '/inicio', 'timestamp': '2026-12-08T18:02:11.619520+00:00'}
+Evento 11 enviado: {'usuario': 'user2', 'pagina': '/productos', 'timestamp': '2026-12-08T18:01:39.775583+00:00'}
+Evento 12 enviado: {'usuario': 'user2', 'pagina': '/inicio', 'timestamp': '2026-12-08T18:01:43.443214+00:00'}
+Evento 13 enviado: {'usuario': 'user2', 'pagina': '/checkout', 'timestamp': '2026-12-08T18:01:52.457468+00:00'}
+Evento 14 enviado: {'usuario': 'user2', 'pagina': '/inicio', 'timestamp': '2026-12-08T18:01:53.584835+00:00'}
+Evento 15 enviado: {'usuario': 'user2', 'pagina': '/contacto', 'timestamp': '2026-12-08T18:01:55.837432+00:00'}
+Evento 16 enviado: {'usuario': 'user2', 'pagina': '/contacto', 'timestamp': '2026-12-08T18:02:00.346902+00:00'}
+Evento 17 enviado: {'usuario': 'user2', 'pagina': '/checkout', 'timestamp': '2026-12-08T18:02:02.598789+00:00'}
+Evento 18 enviado: {'usuario': 'user2', 'pagina': '/checkout', 'timestamp': '2026-12-08T18:02:04.855394+00:00'}
+Evento 19 enviado: {'usuario': 'user2', 'pagina': '/inicio', 'timestamp': '2026-12-08T18:02:08.235945+00:00'}
+Evento 20 enviado: {'usuario': 'user2', 'pagina': '/contacto', 'timestamp': '2026-12-08T18:02:09.363429+00:00'}
+Evento 21 enviado: {'usuario': 'user3', 'pagina': '/productos', 'timestamp': '2026-12-08T18:01:44.570610+00:00'}
+Evento 22 enviado: {'usuario': 'user3', 'pagina': '/contacto', 'timestamp': '2026-12-08T18:01:45.697915+00:00'}
+Evento 23 enviado: {'usuario': 'user3', 'pagina': '/inicio', 'timestamp': '2026-12-08T18:01:50.204813+00:00'}
+Evento 24 enviado: {'usuario': 'user3', 'pagina': '/productos', 'timestamp': '2026-12-08T18:01:51.331609+00:00'}
+Evento 25 enviado: {'usuario': 'user3', 'pagina': '/contacto', 'timestamp': '2026-12-08T18:01:58.094032+00:00'}
+Evento 26 enviado: {'usuario': 'user3', 'pagina': '/contacto', 'timestamp': '2026-12-08T18:01:59.220825+00:00'}
+Evento 27 enviado: {'usuario': 'user3', 'pagina': '/productos', 'timestamp': '2026-12-08T18:02:01.472304+00:00'}
+Evento 28 enviado: {'usuario': 'user3', 'pagina': '/inicio', 'timestamp': '2026-12-08T18:02:05.982471+00:00'}
+Evento 29 enviado: {'usuario': 'user3', 'pagina': '/checkout', 'timestamp': '2026-12-08T18:02:10.489737+00:00'}
+Evento 30 enviado: {'usuario': 'user3', 'pagina': '/contacto', 'timestamp': '2026-12-08T18:02:12.748234+00:00'}
+Total de eventos enviados: 30

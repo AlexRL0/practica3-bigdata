@@ -1,0 +1,32 @@
+{
+  "Prefix": "parquet/!{timestamp:yyyy/MM/dd/HH}/",
+  "ErrorOutputPrefix": "errores/parquet/!{firehose:error-output-type}/!{timestamp:yyyy/MM/dd/HH}/",
+  "BufferingHints": {
+    "SizeInMBs": 64,
+    "IntervalInSeconds": 60
+  },
+  "CompressionFormat": "UNCOMPRESSED",
+  "DataFormatConversionConfiguration": {
+    "Enabled": true,
+    "SchemaConfiguration": {
+      "RoleARN": "LAB_ROLE_ARN_PLACEHOLDER",
+      "CatalogId": "ACCOUNT_ID_PLACEHOLDER",
+      "DatabaseName": "clickstream_db",
+      "TableName": "clickstream_events",
+      "Region": "us-east-1",
+      "VersionId": "LATEST"
+    },
+    "InputFormatConfiguration": {
+      "Deserializer": {
+        "OpenXJsonSerDe": {}
+      }
+    },
+    "OutputFormatConfiguration": {
+      "Serializer": {
+        "ParquetSerDe": {
+          "Compression": "SNAPPY"
+        }
+      }
+    }
+  }
+}

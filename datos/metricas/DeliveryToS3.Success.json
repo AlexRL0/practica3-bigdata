@@ -1,0 +1,19 @@
+{
+    "Label": "DeliveryToS3.Success",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-12-08T19:02:00+01:00",
+            "Average": 1.0,
+            "Sum": 2.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-12-08T19:03:00+01:00",
+            "Average": 1.0,
+            "Sum": 1.0,
+            "Maximum": 1.0,
+            "Unit": "Count"
+        }
+    ]
+}

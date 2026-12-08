@@ -1,0 +1,13 @@
+origen	destino	frecuencia
+/productos	/contacto	3
+/productos	/inicio	3
+/checkout	/inicio	2
+/checkout	/productos	2
+/contacto	/inicio	2
+/inicio	/checkout	2
+/inicio	/contacto	2
+/inicio	/productos	2
+/checkout	/contacto	1
+/contacto	/checkout	1
+/contacto	/productos	1
+/productos	/checkout	1

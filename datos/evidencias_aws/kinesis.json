@@ -1,0 +1,24 @@
+{
+    "StreamDescriptionSummary": {
+        "StreamName": "clickstream-demo",
+        "StreamARN": "arn:aws:kinesis:us-east-1:891377359283:stream/clickstream-demo",
+        "StreamStatus": "ACTIVE",
+        "StreamModeDetails": {
+            "StreamMode": "ON_DEMAND"
+        },
+        "RetentionPeriodHours": 24,
+        "StreamCreationTimestamp": "2026-12-08T18:46:19+01:00",
+        "EnhancedMonitoring": [
+            {
+                "ShardLevelMetrics": []
+            }
+        ],
+        "EncryptionType": "NONE",
+        "OpenShardCount": 4,
+        "ConsumerCount": 0,
+        "MaxRecordSizeInKiB": 1024,
+        "ChannelCount": 0,
+        "RecordDistributionStrategy": "USER_PARTITION_KEY",
+        "QueueCount": 0
+    }
+}
